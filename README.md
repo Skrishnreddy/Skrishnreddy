@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="assets/avatar.png" width="150" alt="Saikrishna G" />
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=39FF14&background=0D111700&center=true&vCenter=true&width=700&lines=%24+whoami;SAIKRISHNA+G+%E2%80%94+DevSecOps+%26+Cloud+Engineer;%24+building+scalable+%26+secure+cloud+infrastructure...;%24+echo+%22Learn.+Build.+Break.+Fix.+Ship.%22" alt="Typing terminal intro" />
 </p>
 
@@ -31,13 +35,14 @@ saikrishna@github:~$ cat focus.txt
 > Cloud infrastructure · CI/CD automation · Security by default · AI-powered DevSecOps
 
 saikrishna@github:~$ echo $LANGUAGES
-> English · ಕನ್ನಡ (Kannada)
+> English · ಕನ್ನಡ (Kannada) · తెలుగు (Telugu) · हिन्दी (Hindi)
 
 saikrishna@github:~$ ./connect.sh
 > 🌐 Portfolio → https://skrishnreddy.github.io/
 > 📄 CV        → https://skrishnreddy.github.io/cv/Saikrishna-G-CV.pdf
 > 💼 LinkedIn  → https://www.linkedin.com/in/saikrishna-cloudops
 > ✉️ Email     → krishnamadhu162308@gmail.com
+> 📞 Phone     → +91 99457 90227
 > 🐙 GitHub    → https://github.com/Skrishnreddy
 ```
 
