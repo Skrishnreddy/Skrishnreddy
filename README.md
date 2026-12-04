@@ -2,6 +2,12 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=39FF14&background=0D111700&center=true&vCenter=true&width=700&lines=%24+whoami;SAIKRISHNA+G+%E2%80%94+DevSecOps+%26+Cloud+Engineer;%24+building+scalable+%26+secure+cloud+infrastructure...;%24+echo+%22Learn.+Build.+Break.+Fix.+Ship.%22" alt="Typing terminal intro" />
 </p>
 
+<p align="center">
+  <a href="https://skrishnreddy.github.io/"><img src="https://img.shields.io/badge/Portfolio-skrishnreddy.github.io-5EEAD4?style=for-the-badge&labelColor=0B0D10" alt="Portfolio: skrishnreddy.github.io" /></a>
+  <a href="https://skrishnreddy.github.io/cv/Saikrishna-G-CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-5EEAD4?style=for-the-badge&labelColor=0B0D10" alt="Download CV (PDF)" /></a>
+  <a href="https://www.linkedin.com/in/saikrishna-cloudops"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
+
 ```bash
 saikrishna@github:~$ whoami
 > SAIKRISHNA G — DevSecOps & Cloud Engineer 🛡️☁️
@@ -18,7 +24,7 @@ saikrishna@github:~$ ls ~/featured-projects
 > 🛡️ aegisops-demo-vulnerable-app/ →  Autonomous AI DevSecOps remediation with GitHub PR automation
 > 🧪 devopslab/                    →  Local-first DevOps & Kubernetes playground with break-and-fix labs + AI teacher
 > 🏟️ stadiumops-ai/                →  GenAI assistant for smart stadium & tournament operations
-> ❄️ SnowShield-CoCo-Copilot/      →  Security copilot project
+> ❄️ SnowShield-CoCo-Copilot/      →  Risk, fraud & regulatory copilot on Snowflake Cortex AI
 
 saikrishna@github:~$ cat focus.txt
 > Cloud infrastructure · CI/CD automation · Security by default · AI-powered DevSecOps
@@ -27,7 +33,9 @@ saikrishna@github:~$ echo $LANGUAGES
 > English · ಕನ್ನಡ (Kannada)
 
 saikrishna@github:~$ ./connect.sh
-> 🌐 Portfolio → https://skrishnreddy.github.io/saikrishna.github.io/
+> 🌐 Portfolio → https://skrishnreddy.github.io/
+> 📄 CV        → https://skrishnreddy.github.io/cv/Saikrishna-G-CV.pdf
+> 💼 LinkedIn  → https://www.linkedin.com/in/saikrishna-cloudops
 > 🐙 GitHub    → https://github.com/Skrishnreddy
 ```
 
