@@ -6,6 +6,7 @@
   <a href="https://skrishnreddy.github.io/"><img src="https://img.shields.io/badge/Portfolio-skrishnreddy.github.io-5EEAD4?style=for-the-badge&labelColor=0B0D10" alt="Portfolio: skrishnreddy.github.io" /></a>
   <a href="https://skrishnreddy.github.io/cv/Saikrishna-G-CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-5EEAD4?style=for-the-badge&labelColor=0B0D10" alt="Download CV (PDF)" /></a>
   <a href="https://www.linkedin.com/in/saikrishna-cloudops"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:krishnamadhu162308@gmail.com"><img src="https://img.shields.io/badge/Email-krishnamadhu162308%40gmail.com-5EEAD4?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B0D10" alt="Email krishnamadhu162308@gmail.com" /></a>
 </p>
 
 ```bash
@@ -16,7 +17,7 @@ saikrishna@github:~$ cat location.txt
 > 📍 Bengaluru, India
 
 saikrishna@github:~$ cat experience.log
-> [2024 - 2026]  Senior Software Engineer  @ CitiusTech Healthcare
+> [2024 - Now ]  Senior Software Engineer  @ CitiusTech Healthcare
 > [2022 - 2024]  Engineer                  @ Cisco (via Adecco India)
 
 saikrishna@github:~$ ls ~/featured-projects
@@ -36,6 +37,7 @@ saikrishna@github:~$ ./connect.sh
 > 🌐 Portfolio → https://skrishnreddy.github.io/
 > 📄 CV        → https://skrishnreddy.github.io/cv/Saikrishna-G-CV.pdf
 > 💼 LinkedIn  → https://www.linkedin.com/in/saikrishna-cloudops
+> ✉️ Email     → krishnamadhu162308@gmail.com
 > 🐙 GitHub    → https://github.com/Skrishnreddy
 ```
 
