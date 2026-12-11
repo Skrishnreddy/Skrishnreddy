@@ -100,6 +100,26 @@ flowchart LR
 
 `FastAPI` `React` `Kubernetes` `kind` `Colima` `Helm` `Docker` `Ollama`
 
+### Bengaluru Bites on Kubernetes — a three-tier app, run like production
+
+**The problem:** most Kubernetes demos stop at a single Deployment. Real services need state, scaling, backups and network isolation.
+
+**The approach:** a FastAPI API, PostgreSQL as a StatefulSet on a persistent volume, and an nginx front end, behind a Traefik Ingress. The HPA scales the API from 2 to 6 pods, a CronJob takes database backups, and default-deny NetworkPolicies allow only frontend → API → database. Pods run as non-root, with a read-only root filesystem for the API, and database credentials live in a Kubernetes Secret, never in Git. Everything is assembled with Kustomize. It's a hands-on learning build run on a local Docker Desktop cluster, not a hosted service.
+
+**[Repository →](https://github.com/Skrishnreddy/bengaluru-bites-k8s)**
+
+```mermaid
+flowchart LR
+  B([Browser]) --> I[Traefik Ingress]
+  I --> F[nginx frontend]
+  F --> A[FastAPI pods · HPA 2–6]
+  A --> P[(postgres-0 StatefulSet)]
+  P --> V[(PersistentVolumeClaim)]
+  C[CronJob backups] --> P
+```
+
+`Kubernetes` `FastAPI` `PostgreSQL` `nginx` `Traefik` `HPA` `NetworkPolicy` `Kustomize`
+
 ## More projects
 
 | Project | What it is | Stack |
