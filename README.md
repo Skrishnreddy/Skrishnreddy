@@ -107,8 +107,6 @@ flowchart LR
 | [SnowShield CoCo Copilot](https://github.com/Skrishnreddy/SnowShield-CoCo-Copilot) | Risk, fraud and regulatory intelligence copilot (hackathon) | Snowflake Cortex AI · Streamlit · Python |
 | [aegisops](https://github.com/Skrishnreddy/aegisops-demo-vulnerable-app) | AI-driven DevSecOps remediation demo with GitHub PR automation | Python · GitHub Actions |
 | [gemini-journal](https://github.com/Skrishnreddy/gemini-journal) | AI journaling app on Cloud Run (Google Cloud Gen AI Academy) | React · Cloud Run · Firestore · Gemini |
-| [aws-devops-assignment](https://github.com/Skrishnreddy/aws-devops-assignment) | CloudWatch alarms, multi-environment Terraform RDS, Jenkins and ECS | AWS · Terraform · Jenkins |
-| [mynewapp](https://github.com/Skrishnreddy/mynewapp) | Spring Boot app with CodePipeline CI/CD and EKS manifests | Java · AWS · Kubernetes |
 | [Ansible-RealTime-Projects](https://github.com/Skrishnreddy/Ansible-RealTime-Projects) | Playbooks for Jenkins, Prometheus as a service and MySQL backups | Ansible · Vagrant |
 
 ## Experience
@@ -128,8 +126,8 @@ Highlights from CitiusTech, as shared on my LinkedIn:
 
 | | Credential | Issued by | Date |
 |---|---|---|---|
-| ![Microsoft](https://img.shields.io/badge/-0078D4?style=flat-square&logo=microsoft&logoColor=white) | [DevOps Engineer Expert (AZ-400)](https://learn.microsoft.com/en-us/users/gsaikrishnareddy-6558/credentials/certification/devops-engineer?tab=credentials-tab) | Microsoft | Oct 2025 · expired Oct 2026 |
-| ![Microsoft](https://img.shields.io/badge/-0078D4?style=flat-square&logo=microsoft&logoColor=white) | [Azure Administrator Associate (AZ-104)](https://learn.microsoft.com/en-us/users/gsaikrishnareddy-6558/credentials/certification/azure-administrator?tab=credentials-tab) | Microsoft | Oct 2025 · expired Oct 2026 |
+| ![Microsoft](https://img.shields.io/badge/-0078D4?style=flat-square&logo=microsoft&logoColor=white) | [DevOps Engineer Expert (AZ-400)](https://learn.microsoft.com/en-us/users/gsaikrishnareddy-6558/credentials/certification/devops-engineer?tab=credentials-tab) | Microsoft | Oct 2025 |
+| ![Microsoft](https://img.shields.io/badge/-0078D4?style=flat-square&logo=microsoft&logoColor=white) | [Azure Administrator Associate (AZ-104)](https://learn.microsoft.com/en-us/users/gsaikrishnareddy-6558/credentials/certification/azure-administrator?tab=credentials-tab) | Microsoft | Oct 2025 |
 | ![Microsoft](https://img.shields.io/badge/-0078D4?style=flat-square&logo=microsoft&logoColor=white) | [Azure Fundamentals (AZ-900)](https://learn.microsoft.com/api/credentials/share/en-us/Gsaikrishnareddy-6558/8D6A340E776B0EAE?sharingId) | Microsoft | Apr 2024 |
 | ![nasscom](https://img.shields.io/badge/nasscom-1f2328?style=flat-square) | [AI-Assisted Coding Developer Workshop](https://www.linkedin.com/feed/update/urn:li:ugcPost:7521143445860593664/) | nasscom | 2026 |
 | ![Google Cloud](https://img.shields.io/badge/-4285F4?style=flat-square&logo=googlecloud&logoColor=white) | [Gen AI Academy APAC 2026, Cohort 3 Ideathon: participation](https://www.linkedin.com/feed/update/urn:li:activity:7523440782507188224/) (submission: Gemini Journal) | Google Cloud · Hack2skill | 2026 |
